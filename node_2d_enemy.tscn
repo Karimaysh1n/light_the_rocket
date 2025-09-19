@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://bgkuxf3etfcxv"]
+
+[ext_resource type="Script" uid="uid://dg8ban75kyahn" path="res://enemy.gd" id="1_mgw76"]
+[ext_resource type="Texture2D" uid="uid://fwtot6vwtjjd" path="res://games_pictures/charachters/main_bob_character/bob_head_original_position.png" id="2_ao3he"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rltjn"]
+size = Vector2(14, 14)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="enemy" type="CharacterBody2D" parent="."]
+script = ExtResource("1_mgw76")
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy"]
+position = Vector2(1, -6)
+texture = ExtResource("2_ao3he")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy"]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_rltjn")

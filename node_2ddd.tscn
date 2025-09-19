@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://dbau3k3xldiqh"]
+
+[ext_resource type="Script" uid="uid://cwwd1ww1chmen" path="res://enemy2D.gd" id="1_qavnu"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kebp5"]
+load_path = "res://.godot/imported/bob_head_original_position.png-48a2b745932c883f10525212753869af.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nnv07"]
+size = Vector2(14, 14)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_qavnu")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(1, -5)
+texture = SubResource("CompressedTexture2D_kebp5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_nnv07")
